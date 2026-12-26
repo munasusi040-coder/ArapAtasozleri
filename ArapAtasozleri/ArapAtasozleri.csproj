@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFrameworks>net11.0-android</TargetFrameworks>
+		<TargetFrameworks>net8.0-android</TargetFrameworks>
 		<OutputType>Exe</OutputType>
 		<RootNamespace>ArapAtasozleri</RootNamespace>
 		<UseMaui>true</UseMaui>
@@ -14,11 +14,8 @@
 		<ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
 		<ApplicationVersion>1</ApplicationVersion>
 
-		<SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
-		<TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
-
-		<WindowsPackageType>None</WindowsPackageType>
-		<Platforms>AnyCPU;x64</Platforms>
+		<SupportedOSPlatformVersion>21.0</SupportedOSPlatformVersion>
+		<TargetPlatformMinVersion>21.0</TargetPlatformMinVersion>
 	</PropertyGroup>
 
 	<ItemGroup>
@@ -31,30 +28,8 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<None Remove="Resources\Raw\proverbs.json" />
-	</ItemGroup>
-
-	<ItemGroup>
-		<PackageReference Include="Microsoft.Maui.Controls" Version="11.0.0" />
-		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="11.0.0" />
-	</ItemGroup>
-
-	<ItemGroup>
-	  <Compile Update="Views\AddProverbPage.xaml.cs">
-	    <DependentUpon>AddProverbPage.xaml</DependentUpon>
-	  </Compile>
-	  <Compile Update="Views\FavoritesPage.xaml.cs">
-	    <DependentUpon>FavoritesPage.xaml</DependentUpon>
-	  </Compile>
-	</ItemGroup>
-
-	<ItemGroup>
-	  <MauiXaml Update="Views\AddProverbPage.xaml">
-	    <Generator>MSBuild:Compile</Generator>
-	  </MauiXaml>
-	  <MauiXaml Update="Views\FavoritesPage.xaml">
-	    <Generator>MSBuild:Compile</Generator>
-	  </MauiXaml>
+		<PackageReference Include="Microsoft.Maui.Controls" Version="8.0.100" />
+		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="8.0.100" />
 	</ItemGroup>
 
 </Project>
