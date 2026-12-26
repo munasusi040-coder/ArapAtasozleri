@@ -1,3 +1,4 @@
+
 name: Build Android APK
 
 on:
@@ -10,7 +11,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
       - name: Setup .NET
         uses: actions/setup-dotnet@v4
@@ -20,14 +22,21 @@ jobs:
       - name: Install MAUI Android workload
         run: dotnet workload install maui-android
 
-      - name: Restore
-        run: dotnet restore ArapAtasozleri/ArapAtasozleri.csproj  net11.0-android
+      - name: Restore Android project
+        run: dotnet restore ArapAtasozleri/ArapAtasozleri.csproj -p:TargetFramework=net11.0-android
 
-      - name: Publish
-        run: dotnet publish ArapAtasozleri/ArapAtasozleri.csproj -f net11.0-android -c Release -p:AndroidPackageFormat=apk
+      - name: Publish APK
+        run: dotnet publish ArapAtasozleri/ArapAtasozleri.csproj -f net11.0-android -c Release -p:AndroidPackageFormats=apk
+
+      - name: Verify APK
+        run: |
+          find ArapAtasozleri/bin/Release/net11.0-android/publish -type f -name "*.apk"
+          test -n "$(find ArapAtasozleri/bin/Release/net11.0-android/publish -type f -name '*.apk')"
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: ArapAtasozleri-APK
-          path: '**/bin/Release/net11.0-android/publish/*.apk' 
+          path: ArapAtasozleri/bin/Release/net11.0-android/publish/*.apk
+          if-no-files-found: error
+          retention-days: 14
