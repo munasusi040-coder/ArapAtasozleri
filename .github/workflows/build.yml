@@ -30,4 +30,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ArapAtasozleri-APK
-          path: '**/bin/Release/net11.0-android/publish/*.apk'
+          path: '**/bin/Release/net11.0-android/publish/*.apk' 
