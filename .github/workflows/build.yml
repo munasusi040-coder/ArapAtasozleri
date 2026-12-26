@@ -21,7 +21,7 @@ jobs:
         run: dotnet workload install maui-android
 
       - name: Restore
-        run: dotnet restore ArapAtasozleri/ArapAtasozleri.csproj -f net11.0-android
+        run: dotnet restore ArapAtasozleri/ArapAtasozleri.csproj  net11.0-android
 
       - name: Publish
         run: dotnet publish ArapAtasozleri/ArapAtasozleri.csproj -f net11.0-android -c Release -p:AndroidPackageFormat=apk
