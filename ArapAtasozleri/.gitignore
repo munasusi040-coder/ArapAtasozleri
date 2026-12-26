@@ -1,0 +1,17 @@
+# ملفات البناء
+bin/
+obj/
+**/bin/
+**/obj/
+
+# ملفات Visual Studio
+.vs/
+*.user
+*.suo
+
+# ملفات NuGet
+*.nupkg
+packages/
+
+# ملفات أخرى
+*.log

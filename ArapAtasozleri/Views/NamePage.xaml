@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ArapAtasozleri.Views.NamePage"
+             BackgroundColor="#F3F1EB"
+             Shell.NavBarIsVisible="False">
+
+    <VerticalStackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+
+        <Label Text="Hoş geldiniz!"
+               FontSize="24"
+               FontAttributes="Bold"
+               TextColor="#172B3A"
+               HorizontalOptions="Center" />
+
+        <Label Text="Adınızı girin"
+               FontSize="16"
+               TextColor="#52616B"
+               Margin="0,10,0,0" />
+
+        <Entry x:Name="NameEntry"
+               Placeholder="Örn: Wlaa"
+               FontSize="18"
+               BackgroundColor="#FFFFFF"
+               TextColor="#172B3A"
+               PlaceholderColor="#A3A9AC"
+               HeightRequest="50" />
+
+        <Label Text="Dil seçin"
+               FontSize="16"
+               TextColor="#172B3A"
+               Margin="0,10,0,0" />
+
+        <Picker x:Name="LanguagePicker"
+                Title="Dil seçin"
+                FontSize="16"
+                BackgroundColor="#FFFFFF"
+                TextColor="#172B3A"
+                HeightRequest="90">
+            <Picker.ItemsSource>
+                <x:Array Type="{x:Type x:String}">
+                    <x:String>Türkçe</x:String>
+                    <x:String>English</x:String>
+                    <x:String>Français</x:String>
+                    <x:String>العربية</x:String>
+                </x:Array>
+            </Picker.ItemsSource>
+        </Picker>
+
+        <Button Text="DEVAM ET"
+                BackgroundColor="#172B3A"
+                TextColor="#D8B978"
+                FontAttributes="Bold"
+                FontSize="18"
+                HeightRequest="50"
+                CornerRadius="25"
+                Clicked="OnContinueClicked" />
+
+    </VerticalStackLayout>
+</ContentPage>

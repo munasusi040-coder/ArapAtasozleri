@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ArapAtasozleri.Views.FavoritesPage"
+             BackgroundColor="#F3F1EB"
+             Shell.NavBarIsVisible="False">
+
+    <Grid RowDefinitions="Auto, *">
+
+        <!-- الشريط العلوي -->
+        <Grid Grid.Row="0"
+              ColumnDefinitions="Auto, *"
+              ColumnSpacing="10"
+              Padding="20,40,20,15"
+              BackgroundColor="#172B3A">
+            <Button Grid.Column="0"
+                    Text="←"
+                    FontSize="22"
+                    BackgroundColor="Transparent"
+                    TextColor="#D8B978"
+                    WidthRequest="45"
+                    HeightRequest="45"
+                    Clicked="OnBackClicked" />
+
+            <!-- عنوان الصفحة بالتركية -->
+            <Label Grid.Column="1"
+                   Text="❤️ Favoriler"
+                   FontSize="20"
+                   FontAttributes="Bold"
+                   TextColor="#D8B978"
+                   VerticalOptions="Center" />
+        </Grid>
+
+        <!-- قائمة المفضلة -->
+        <CollectionView Grid.Row="1"
+                        x:Name="FavoritesCollection"
+                        Margin="15"
+                        SelectionMode="None">
+            <CollectionView.EmptyView>
+                <!-- رسالة عند عدم وجود مفضلة بالتركية -->
+                <Label Text="Henüz favori atasözü yok."
+                       FontSize="16"
+                       TextColor="#8A9295"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"
+                       Margin="0,50,0,0" />
+            </CollectionView.EmptyView>
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Margin="0,0,0,12"
+                           Padding="16"
+                           BackgroundColor="#FFFFFF"
+                           CornerRadius="16"
+                           HasShadow="True"
+                           BorderColor="#E5DCC8">
+                        <VerticalStackLayout Spacing="8">
+                            <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
+                                <Label Grid.Column="0"
+                                       Text="{Binding ArabicText}"
+                                       FontSize="22"
+                                       FontAttributes="Bold"
+                                       TextColor="#172B3A"
+                                       HorizontalTextAlignment="End"
+                                       FlowDirection="RightToLeft"
+                                       VerticalOptions="Center" />
+                                <!-- زر إزالة من المفضلة -->
+                                <Button Grid.Column="1"
+                                        Text="💔"
+                                        FontSize="20"
+                                        BackgroundColor="Transparent"
+                                        WidthRequest="45"
+                                        HeightRequest="45"
+                                        Clicked="OnRemoveFavoriteClicked" />
+                            </Grid>
+                            <BoxView HeightRequest="1" Color="#E8DFC9" />
+                            <Label Text="{Binding Meaning}"
+                                   FontSize="16"
+                                   TextColor="#52616B"
+                                   LineBreakMode="WordWrap" />
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>

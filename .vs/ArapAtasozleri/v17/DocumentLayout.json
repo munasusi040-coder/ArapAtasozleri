@@ -1,0 +1,233 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D090EF79-96D5-4795-BDA2-2BE8A74B53B4}|ArapAtasozleri\\ArapAtasozleri.csproj|c:\\users\\musts\\source\\repos\\arapatasozleri\\arapatasozleri\\resources\\raw\\proverbs.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D090EF79-96D5-4795-BDA2-2BE8A74B53B4}|ArapAtasozleri\\ArapAtasozleri.csproj|solutionrelative:arapatasozleri\\resources\\raw\\proverbs.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D090EF79-96D5-4795-BDA2-2BE8A74B53B4}|ArapAtasozleri\\ArapAtasozleri.csproj|C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\arapatasozleri\\views\\namepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D090EF79-96D5-4795-BDA2-2BE8A74B53B4}|ArapAtasozleri\\ArapAtasozleri.csproj|solutionrelative:arapatasozleri\\views\\namepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D090EF79-96D5-4795-BDA2-2BE8A74B53B4}|ArapAtasozleri\\ArapAtasozleri.csproj|C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\arapatasozleri\\views\\welcomepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D090EF79-96D5-4795-BDA2-2BE8A74B53B4}|ArapAtasozleri\\ArapAtasozleri.csproj|solutionrelative:arapatasozleri\\views\\welcomepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D090EF79-96D5-4795-BDA2-2BE8A74B53B4}|ArapAtasozleri\\ArapAtasozleri.csproj|C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\arapatasozleri\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D090EF79-96D5-4795-BDA2-2BE8A74B53B4}|ArapAtasozleri\\ArapAtasozleri.csproj|solutionrelative:arapatasozleri\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\ArapAtasozleri\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ArapAtasozleri\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D090EF79-96D5-4795-BDA2-2BE8A74B53B4}|ArapAtasozleri\\ArapAtasozleri.csproj|C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\arapatasozleri\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D090EF79-96D5-4795-BDA2-2BE8A74B53B4}|ArapAtasozleri\\ArapAtasozleri.csproj|solutionrelative:arapatasozleri\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D090EF79-96D5-4795-BDA2-2BE8A74B53B4}|ArapAtasozleri\\ArapAtasozleri.csproj|C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\arapatasozleri\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D090EF79-96D5-4795-BDA2-2BE8A74B53B4}|ArapAtasozleri\\ArapAtasozleri.csproj|solutionrelative:arapatasozleri\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 25,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f5cd1b51-c771-5648-966f-646d419b1e7c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{7f40df72-066b-4810-a08b-c0fbed76c948}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "proverbs.json",
+              "DocumentMoniker": "C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\ArapAtasozleri\\Resources\\Raw\\proverbs.json",
+              "RelativeDocumentMoniker": "ArapAtasozleri\\Resources\\Raw\\proverbs.json",
+              "ToolTip": "C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\ArapAtasozleri\\Resources\\Raw\\proverbs.json",
+              "RelativeToolTip": "ArapAtasozleri\\Resources\\Raw\\proverbs.json",
+              "ViewState": "AQIAADAAAAAAAAAAAAAAAAYAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-01T13:14:34.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NamePage.xaml",
+              "DocumentMoniker": "C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\ArapAtasozleri\\Views\\NamePage.xaml",
+              "RelativeDocumentMoniker": "ArapAtasozleri\\Views\\NamePage.xaml",
+              "ToolTip": "C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\ArapAtasozleri\\Views\\NamePage.xaml",
+              "RelativeToolTip": "ArapAtasozleri\\Views\\NamePage.xaml",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAACMAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-01T13:09:52.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WelcomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\ArapAtasozleri\\Views\\WelcomePage.xaml",
+              "RelativeDocumentMoniker": "ArapAtasozleri\\Views\\WelcomePage.xaml",
+              "ToolTip": "C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\ArapAtasozleri\\Views\\WelcomePage.xaml",
+              "RelativeToolTip": "ArapAtasozleri\\Views\\WelcomePage.xaml",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-01T13:09:44.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\ArapAtasozleri\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "ArapAtasozleri\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\ArapAtasozleri\\AppShell.xaml.cs",
+              "RelativeToolTip": "ArapAtasozleri\\AppShell.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAABaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:08:02.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\ArapAtasozleri\\AppShell.xaml",
+              "RelativeDocumentMoniker": "ArapAtasozleri\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\ArapAtasozleri\\AppShell.xaml",
+              "RelativeToolTip": "ArapAtasozleri\\AppShell.xaml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-01T13:07:53.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\ArapAtasozleri\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "ArapAtasozleri\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\ArapAtasozleri\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "ArapAtasozleri\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AQIAADQAAAAAAAAAAAAkwEMAAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:07:10.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\ArapAtasozleri\\App.xaml",
+              "RelativeDocumentMoniker": "ArapAtasozleri\\App.xaml",
+              "ToolTip": "C:\\Users\\musts\\source\\repos\\ArapAtasozleri\\ArapAtasozleri\\App.xaml",
+              "RelativeToolTip": "ArapAtasozleri\\App.xaml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-01T12:54:09.926Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

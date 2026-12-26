@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ArapAtasozleri.Views.AddProverbPage"
+             BackgroundColor="#F3F1EB"
+             Shell.NavBarIsVisible="False">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25,40,25,25" Spacing="15">
+
+            <!-- عنوان الصفحة بالتركية -->
+            <Label Text="Yeni Atasözü Ekle"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   TextColor="#172B3A"
+                   HorizontalOptions="Center" />
+
+            <!-- حقل النص العربي -->
+            <Label Text="Arapça Metin *" FontSize="15" TextColor="#52616B" />
+            <Editor x:Name="ArabicEditor"
+                    Placeholder="Örn: الصبر مفتاح الفرج"
+                    FontSize="17"
+                    BackgroundColor="#FFFFFF"
+                    TextColor="#172B3A"
+                    PlaceholderColor="#A3A9AC"
+                    HeightRequest="80"
+                    FlowDirection="RightToLeft" />
+
+            <!-- حقل الترجمة التركية -->
+            <Label Text="Türkçe Açıklama *" FontSize="15" TextColor="#52616B" />
+            <Editor x:Name="TurkishEditor"
+                    Placeholder="Türkçe açıklama"
+                    FontSize="16"
+                    BackgroundColor="#FFFFFF"
+                    TextColor="#172B3A"
+                    PlaceholderColor="#A3A9AC"
+                    HeightRequest="80" />
+
+            <!-- حقل الترجمة الإنجليزية -->
+            <Label Text="İngilizce Açıklama" FontSize="15" TextColor="#52616B" />
+            <Editor x:Name="EnglishEditor"
+                    Placeholder="English meaning"
+                    FontSize="16"
+                    BackgroundColor="#FFFFFF"
+                    TextColor="#172B3A"
+                    PlaceholderColor="#A3A9AC"
+                    HeightRequest="80" />
+
+            <!-- حقل الترجمة الفرنسية -->
+            <Label Text="Fransızca Açıklama" FontSize="15" TextColor="#52616B" />
+            <Editor x:Name="FrenchEditor"
+                    Placeholder="Signification en français"
+                    FontSize="16"
+                    BackgroundColor="#FFFFFF"
+                    TextColor="#172B3A"
+                    PlaceholderColor="#A3A9AC"
+                    HeightRequest="80" />
+
+            <!-- زر الحفظ -->
+            <Button Text="💾 Atasözünü Kaydet"
+                    BackgroundColor="#172B3A"
+                    TextColor="#D8B978"
+                    FontAttributes="Bold"
+                    FontSize="18"
+                    HeightRequest="50"
+                    CornerRadius="25"
+                    Margin="0,10,0,0"
+                    Clicked="OnSaveClicked" />
+
+            <!-- زر الرجوع -->
+            <Button Text="← Geri"
+                    BackgroundColor="Transparent"
+                    TextColor="#172B3A"
+                    FontSize="16"
+                    Clicked="OnBackClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
