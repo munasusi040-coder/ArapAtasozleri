@@ -14,8 +14,8 @@
 		<ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
 		<ApplicationVersion>1</ApplicationVersion>
 
-		<SupportedOSPlatformVersion>21.0</SupportedOSPlatformVersion>
-		<TargetPlatformMinVersion>21.0</TargetPlatformMinVersion>
+		<SupportedOSPlatformVersion>24.0</SupportedOSPlatformVersion>
+		<TargetPlatformMinVersion>24.0</TargetPlatformMinVersion>
 	</PropertyGroup>
 
 	<ItemGroup>
